@@ -1,0 +1,39 @@
+[workspace]
+name = "sar-wkshop"
+version = "0.1.0"
+description = "Hands-on SAR image processing workshop "
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
+
+[dependencies]
+python = "3.12.*"
+
+# core geospatial + SAR
+gdal = "*"
+rasterio = "*"
+geopandas = "*"
+scikit-image = "*"
+numpy = "*"
+matplotlib = "*"
+
+# array / data helpers
+scipy = "*"
+pandas = "*"
+xarray = "*"
+rioxarray = "*"
+tqdm = "*"
+
+# JupyterLab + interactive tooling
+jupyterlab = ">=4.0"
+ipykernel = "*"
+ipywidgets = "*"
+ipympl = "*"
+spyder = "*"
+
+[pypi-dependencies]
+lckr-jupyterlab-variableinspector = "*"
+gdown = "*"
+
+[tasks]
+lab = "jupyter lab"
+spyder = "spyder"

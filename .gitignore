@@ -1,0 +1,42 @@
+# ----- SAR data: keep the folder, exclude all datasets from the commit
+datasets/*
+!datasets/.gitkeep
+!datasets/README.md
+
+
+#notebooks/*
+#!notebooks/.gitkeep
+#!notebooks/README.md
+
+# raster / SAR product formats (in case they land elsewhere)
+*.tif
+*.tiff
+*.img
+*.SAFE/
+*.zip
+*.tar
+*.tar.gz
+*.dim
+*.data/
+*.nc
+*.h5
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+
+# ----- conda -----
+.conda/
+
+# ----- OS / editor cruft -----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
