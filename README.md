@@ -18,7 +18,7 @@ same on Windows, macOS, and Linux.
 | 1 | **Introduction to Microwave Remote Sensing** | Foundations, SAR geometry, image formation (SLC vs GRD), opening data with GDAL, NumPy on SAR arrays, the visualization / stretch problem |
 | 2 | **Sentinel-1 Data & Speckle Filtering** | Sentinel-1 modes/products, multilooking, and speckle filtering (boxcar + Lee from scratch) with ENL metrics |
 | 3 | **Radiometric Calibration** | DN → σ⁰ from scratch, reading the calibration LUT, interpolating and applying it |
-| 4 | **Applications** | **vegetation** --> **false-colour composite**, and further backscatter applications |
+| 4 | **Applications** |**Ship detection** (CA-CFAR) and **vegetation** --> **false-colour composite**, and **flood mapping**|
 
 Processing chain throughout: **open → calibrate (DN → σ⁰) → speckle filter →
 application**, always in **linear power**, converting to **dB only for display**.
@@ -59,8 +59,8 @@ Restart your terminal afterwards so `pixi` is on your PATH.
 ### 2. Get the repository
 
 ```bash
-git clone https://github.com/shubh-acad/Microwave_Image_Processing_SAR_Tutorial_EuroScipy_2026.git
-cd "Microwave_Image_Processing_SAR_Tutorial_EuroScipy_2026"
+git clone https://github.com/shubh-acad/Microwave_Image_Processing_SAR_Workshop_FOSS4G_2026.git
+cd "Microwave_Image_Processing_SAR_Workshop_FOSS4G_2026"
 ```
 
 ### 3. Launch — one command
